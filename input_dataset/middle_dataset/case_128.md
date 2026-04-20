@@ -1,9 +1,22 @@
-До уваги
+# Тестовий кейс #128
 
-need to finish the Q1 report asap, assign to Igor or Marina — deadline was last week.
-Data sources: Amplitude, CRM, Jira — all have access, just need someone to pull.
-Template: Google Drive / Reports / Q1 Template — straightforward, 2-3 hours work.
-Board meeting this Friday — CEO needs this before Thursday evening.
-If neither Igor nor Marina can do it — I'll do it myself tonight.
-After finishing: send to CEO and Maryna, update Jira task status.
-Note to self: set up automated reporting dashboard to avoid this next quarter.
+```
+Аналіз після 3 місяців використання нового офісу · серпень
+
+Серпень. Вже 2.5 місяці на Рейтарській 8.
+
+Що змінилось в команді:
+→ Люди приходять охочіше — помічаю що Slack "good morning" зменшився (більше живого спілкування)
+→ Обіди разом: 70% команди їдять разом мінімум 3 рази/тиждень
+→ Deep work: тихий куток використовують стабільно, конфліктів немає
+
+Одна несподівана проблема: холодна кімната переговорна #2.
+Кондиціонер дме прямо на стіл. Влад відмовляється там сидіти.
+Рішення: купити екран-відхилювач ($30 в OBI) — чому не зробили раніше?
+
+Ще одна: Роман і Тетяна (новий Backend) хочуть remote 3 дні/тиждень.
+Це ок — але треба сформулювати політику. Зараз кожен домовляється окремо.
+
+Написати офіційну hybrid policy до 1 вересня:
+Remote: до 3 днів/тиждень. Вівторок і четвер — обов'язково в офісі.
+```

@@ -1,9 +1,26 @@
-Записка
+# Тестовий кейс #139
 
-Call with the team on Wednesday at 10:00 — link: meet.google.com/abc-defg.
-Agenda: Q2 planning, roadmap review, team updates — send to everyone day before.
-Prepare my part: Q1 metrics summary and Q2 priorities — 10 minute presentation.
-Record the meeting — Zoom recording to Drive / Meetings / April 2026.
-Facilitator: Maryna is leading — she's preparing the agenda already.
-All team members mandatory: Ihor, Maryna, Vasyl, Tetiana — no substitutes.
-Duration: 90 minutes max, short break after first hour.
+```
+Переговори по annual plan · Enterprise · листопад
+
+Ввели Annual plan у жовтні: -20% від monthly.
+Перший місяць: 3 Enterprise клієнти перейшли на annual.
+
+Переговори з ТОВ "Інфотех" (potential new client):
+120 seats · 18 місяців контракт — вони хочуть.
+
+Їх запит:
+→ 25% discount (ми пропонуємо 20%)
+→ Виділений onboarding менеджер
+→ Custom SLA 99.9%
+
+Наша позиція:
+→ 22% discount (зустріч напівдорозі)
+→ Онбординг: я особисто проведу 2 сесії + CSM підтримка
+→ SLA: 99.7% (підтверджено uptimerobot.com) — не можемо обіцяти 99.9% без investment
+
+Потенційна цінність: $3,024/міс × 18 = $54,432 за контракт.
+Заради цього варто зустрітись особисто.
+
+Зустріч: 12 листопада · 14:00 · їхній офіс (Поділ).
+```

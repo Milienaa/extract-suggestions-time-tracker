@@ -1,9 +1,25 @@
-Нагадування
+# Тестовий кейс #137
 
-Список для читання в травні — хочу нарешті надолужити відставання.
-"Атомні звички" — почав, залишилось ~150 сторінок, дочитати до 10 травня.
-"Inspired" by Marty Cagan — класика для PM, довго відкладав, час прочитати.
-"The Staff Engineer's Path" — для Ігоря після мене, порадити йому.
-Стаття "Why startups fail" в First Round Review — відкрита вкладка 2 тижні.
-Lenny's Podcast ep. 234 про retention — скачати на дорогу до Варшави.
-Ціль: 2 книги за травень — зараз відстаю на 3 книги від річного плану.
+```
+Q4 2026 OKR planning · жовтень
+
+Із закритим раундом B і iOS app в бета — час думати про кінець року.
+
+Objective 1: Стати справжнім командним продуктом
+KR1: Real-time collaboration GA (general availability) до 1 жовтня → В плані
+KR2: 5 нових Enterprise клієнтів (Q4) → Aggressive але реально
+KR3: Net Revenue Retention 110%+ → Поточний: 104%
+
+Objective 2: Mobile як конкурентна перевага
+KR1: iOS app у App Store до 15 жовтня
+KR2: iOS D30 retention 30%+
+KR3: 10% MAU через mobile до кінця Q4
+
+Objective 3: Операційна зрілість для scale
+KR1: Hiring plan виконано (всі 4 ролі закриті)
+KR2: Tech debt < 20% спринту (зараз ~30%)
+KR3: Incident response time < 30 хвилин
+
+Найважливіше Q4 рішення: починати продавати Annual plan активно.
+Annual = кращий cashflow + нижчий churn. Знижка 20% за annual prepay.
+```
